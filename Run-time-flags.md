@@ -8,4 +8,5 @@ This command tells the program to add partial dos files ranging from start to fi
 
 Ex.
 `./CDOSVASP -add 0-23`
+
 The code above tells CDOSVASP to add files 0->23 (24 files in total) and CDOSVASP will generate a file called AddedPartialDos(0-23)
